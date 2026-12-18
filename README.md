@@ -12,4 +12,14 @@ Site oficial do **Garçom**, o bot da Taberna do Dogão.
 - **Painéis do servidor** e **canais travados de leitura**
 - **Moderação básica**
 
+## Comandos novos
+
+- `!anterior` — volta para a música anterior
+- `!loop musica` / `!loop fila` / `!loop off` — repete a música atual, repete a fila inteira ou desliga o loop
+- `!fila` — mostra a fila de músicas
+- `!assistir` — assistir junto na call
+- `#logs-musica` — canal de logs de música
+- **Ficha única** — o registro/ficha do RPG é feito uma única vez por pessoa
+- **Anti-link suspeito** — moderação que bloqueia links suspeitos
+
 O código do bot fica no repositório [garcom](https://github.com/Taberna-do-Dogao/garcom).
